@@ -14,7 +14,7 @@ A cinematic way to discover films, series and anime, keep track of what you watc
 [![Privacy](https://img.shields.io/badge/ads%20%C2%B7%20trackers%20%C2%B7%20analytics-none-444?style=flat-square)](https://parda-3.vercel.app/privacy.html)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-b31b1b?style=flat-square)](LICENSE)
 
-[**Open the live site**](https://parda-3.vercel.app/) &nbsp;·&nbsp; [Watch the reel (66s, with sound)](https://github.com/ridhanbholakiya198-code/PARDA/raw/main/assets/videos/00-parda-showcase-reel.mp4) &nbsp;·&nbsp; [Report an issue](https://github.com/ridhanbholakiya198-code/PARDA/issues/new/choose)
+[**Open the live site**](https://parda-3.vercel.app/) &nbsp;·&nbsp; [Watch the reel](#demo) &nbsp;·&nbsp; [Report an issue](https://github.com/ridhanbholakiya198-code/PARDA/issues/new/choose)
 
 <br />
 
@@ -23,6 +23,10 @@ A cinematic way to discover films, series and anime, keep track of what you watc
 </div>
 
 ---
+
+## Demo
+
+https://github.com/user-attachments/assets/2abf6ab4-262c-4ca0-a7e2-d2c2b666572f
 
 ## About
 
@@ -113,7 +117,7 @@ No install and no account needed: open **[parda-3.vercel.app](https://parda-3.ve
 
 ## Videos
 
-The full reel is [66 seconds](https://github.com/ridhanbholakiya198-code/PARDA/raw/main/assets/videos/00-parda-showcase-reel.mp4). Shorter clips per feature:
+The full reel (66 seconds, with sound) is at the top of this page. Shorter clips per feature:
 
 | Clip | Length |
 |---|---|
