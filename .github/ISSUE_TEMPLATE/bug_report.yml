@@ -1,0 +1,31 @@
+name: Bug report
+description: Something on PARDA is broken or looks wrong
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell us what you saw and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open ...\n2. Tap ...\n3. See ..."
+  - type: input
+    id: where
+    attributes:
+      label: Page or title
+      description: The page, film or series where it happened.
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "Android 14, Chrome 130 (or installed app)"
+  - type: textarea
+    id: shot
+    attributes:
+      label: Screenshot or recording
+      description: Drag an image or video here (optional).
